@@ -2,7 +2,6 @@
 
 ```bash
 pip install -r requirements.txt
-source ~/venv_cal/bin/activate
 python main.py
 ```
 
@@ -33,8 +32,3 @@ python seed_demo.py          # только на пустой базе
 Будильник берёт `reminder_time` невыполненных задач, где вы исполнитель. «Понятно» или «Открыть задачи»
 помечают напоминание показанным (таблица `task_reminders_shown`). «Через 5 мин» откладывает его до
 перезапуска приложения. Напоминания, пропущенные при закрытом приложении, показываются при следующем входе.
-
-## Тесты
-```bash
-python -m unittest discover -s app_tests -t .
-```
